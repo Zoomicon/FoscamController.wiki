@@ -1,8 +1,3 @@
-FoscamController
-=======================================
-http://FoscamController.codeplex.com
-
-
 Description
 -----------
 
